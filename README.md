@@ -34,7 +34,8 @@ Desarrollar un sistema que permita administrar las ventas, productos, clientes e
 Scrum.
 
 ## Enlaces
-- Trello: Pendiente de vincular.
+
+- [Tablero Scrum de Trello](https://trello.com/b/ITFtdT96/muebleria-morales-zaid)
 - [Acta de constitución](docs/acta_constitucion.md)
 
 ## Tecnologías

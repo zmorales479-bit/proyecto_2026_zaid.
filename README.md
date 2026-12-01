@@ -12,7 +12,7 @@ Desarrollar un sistema que permita administrar las ventas, productos, clientes e
 
 ## Integrantes y roles
 - Zaid Carbajal Morales.
-- Matrícula: PENDIENTE.
+- Matrícula: 10066816.
 - Rol: Scrum Master y desarrollador.
 
 ## Historias de usuario
